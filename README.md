@@ -18,3 +18,5 @@ python -m streamlit run dashboard/app.py --server.address 127.0.0.1
 ```
 
 Saved results open without downloading the article corpus. See the [technical guide](TECHNICAL.md), [results and limitations](reports/results.md), and [leakage audit](reports/leakage_audit.md).
+
+The project code is available under the [MIT License](LICENSE).
