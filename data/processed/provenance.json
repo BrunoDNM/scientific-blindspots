@@ -1,0 +1,1994 @@
+{
+  "source": "https://api.openalex.org/works",
+  "license": "CC0",
+  "benchmark": "retrospective_publication_date",
+  "selection": "Complete returned article set for fixed primary-source panel, by publication year",
+  "panel": [
+    {
+      "id": "S86033158",
+      "title": "PLOS Computational Biology"
+    },
+    {
+      "id": "S207023548",
+      "title": "Neural Computation"
+    },
+    {
+      "id": "S27455496",
+      "title": "Journal of Computational Neuroscience"
+    },
+    {
+      "id": "S2504380752",
+      "title": "EPJ Data Science"
+    },
+    {
+      "id": "S2531583244",
+      "title": "Journal of Complex Networks"
+    },
+    {
+      "id": "S4210196583",
+      "title": "Journal of Computational Social Science"
+    }
+  ],
+  "strata": [
+    {
+      "year": 2005,
+      "works": 477,
+      "pages": 5
+    },
+    {
+      "year": 2006,
+      "works": 244,
+      "pages": 3
+    },
+    {
+      "year": 2007,
+      "works": 322,
+      "pages": 4
+    },
+    {
+      "year": 2008,
+      "works": 439,
+      "pages": 5
+    },
+    {
+      "year": 2009,
+      "works": 569,
+      "pages": 6
+    },
+    {
+      "year": 2010,
+      "works": 605,
+      "pages": 7
+    },
+    {
+      "year": 2011,
+      "works": 594,
+      "pages": 6
+    },
+    {
+      "year": 2012,
+      "works": 672,
+      "pages": 7
+    },
+    {
+      "year": 2013,
+      "works": 718,
+      "pages": 8
+    },
+    {
+      "year": 2014,
+      "works": 778,
+      "pages": 8
+    },
+    {
+      "year": 2015,
+      "works": 790,
+      "pages": 8
+    },
+    {
+      "year": 2016,
+      "works": 784,
+      "pages": 8
+    },
+    {
+      "year": 2017,
+      "works": 821,
+      "pages": 9
+    },
+    {
+      "year": 2018,
+      "works": 778,
+      "pages": 8
+    },
+    {
+      "year": 2019,
+      "works": 874,
+      "pages": 9
+    },
+    {
+      "year": 2020,
+      "works": 956,
+      "pages": 10
+    },
+    {
+      "year": 2021,
+      "works": 1258,
+      "pages": 13
+    },
+    {
+      "year": 2022,
+      "works": 1099,
+      "pages": 11
+    },
+    {
+      "year": 2023,
+      "works": 918,
+      "pages": 10
+    },
+    {
+      "year": 2024,
+      "works": 1077,
+      "pages": 11
+    },
+    {
+      "year": 2025,
+      "works": 1174,
+      "pages": 12
+    }
+  ],
+  "works": 15947,
+  "pages": [
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2005,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "c7f3831b80a029ebf89aefffa99be157219df9fd70e1bdd7ff2c425aa07fe893",
+      "fetched_at_utc": "2026-11-14T17:52:37.030526+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2005,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "884641fddb76ad10bbb4609200e5d918946c03fceb38352a2883eafb89a4b8f0",
+      "fetched_at_utc": "2026-11-14T17:52:38.251299+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2005,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "b7e464ca73fd98a3e766d382a4d03c41a0afb4f8bd0426b54cd8e5b16115b35f",
+      "fetched_at_utc": "2026-11-14T17:52:39.611419+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2005,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "2cfcd31b7251f4116adf8f099e8f0d20154cd08bee74ebec261719cd508d4079",
+      "fetched_at_utc": "2026-11-14T17:52:40.659484+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2005,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "0c2f9e914a873dd7f5d2feb990a2e7d85c3c64cac4fa8c6fa44bf83aa0ca87b6",
+      "fetched_at_utc": "2026-11-14T17:52:41.791829+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2006,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "1cba8214807b7e90db9dba9978c62a8c332947f995c3c258be41ee70a9849e71",
+      "fetched_at_utc": "2026-11-14T17:52:43.195513+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2006,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "31d566230126a2ce42ed856620e2001d4b11aa74d195ecd7cb1c3df0b0af7098",
+      "fetched_at_utc": "2026-11-14T17:52:44.544081+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2006,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "4c620c7bae8cf16e7a31a7f346d8ba901c362bd458b0fbfd6dba1e21c86fe67e",
+      "fetched_at_utc": "2026-11-14T17:52:45.318931+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2007,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "6b9f4a9510a74f3c7a615c82f46796622f6f8563e7f3bea345635e0089723f6f",
+      "fetched_at_utc": "2026-11-14T17:52:46.673299+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2007,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "34a2c9a611ef8b98895c344a550da9bd0c206467dce4b89600a40dbc27513eb4",
+      "fetched_at_utc": "2026-11-14T17:52:48.022099+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2007,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "426155cbac5b52419be2ccae4c6b1a2a7004d45172d9f4ae97e081a685e2cd2f",
+      "fetched_at_utc": "2026-11-14T17:52:49.028426+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2007,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "1584d549b41a799d8a8c93c84074540f9b3137a7eee19104cc40c105b8533aee",
+      "fetched_at_utc": "2026-11-14T17:52:49.993617+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2008,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "b3771734819c35c909a433d25411207c2b5bf56b66836e7ad6097bc20d3ccf20",
+      "fetched_at_utc": "2026-11-14T17:49:07.379880+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2008,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "625d2204f2701c4c388429d1b0515e81f464cd577597562bddedd36dee34c60b",
+      "fetched_at_utc": "2026-11-14T17:49:09.194716+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2008,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "a684a9ac5ab1909157779752e235fe13bb111b5a2d5622d400027d5f0298d432",
+      "fetched_at_utc": "2026-11-14T17:49:10.635123+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2008,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "53efd42781d03f21ed8ea15ac49675dbae6df1695019aa0b8a38c2744dfdc97b",
+      "fetched_at_utc": "2026-11-14T17:49:12.076002+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2008,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "6890eac306d86716f0edc83174312b1354a0e19f857312c52f02ed74559c77cf",
+      "fetched_at_utc": "2026-11-14T17:49:13.159458+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2009,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "b9cf365a2be6402dae543f0e790c3b2b5950d4cee6a616c3d336ee8a57398212",
+      "fetched_at_utc": "2026-11-14T17:49:14.291366+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2009,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "e8535f392c58ddb67f949eb3cf7004adbd0fbc7a5846d7cf6b6d643186231cc3",
+      "fetched_at_utc": "2026-11-14T17:49:15.803038+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2009,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "a7399041099a65dd88c7b307733193b8f0e7cfdcca79434e89095d0df869e4b2",
+      "fetched_at_utc": "2026-11-14T17:49:16.929923+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2009,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "10457b72063e042bf5515d57c771ee54b1c2f82b89ff1c3c09f4f2688a3aec55",
+      "fetched_at_utc": "2026-11-14T17:49:18.314698+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2009,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "6635b2fe28e07a4baa6bad68ab01f2168ceb0d26ee439b04f9e3e2f753098135",
+      "fetched_at_utc": "2026-11-14T17:49:19.383541+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2009,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "78fc52639ace13e85feae24485557530c9375724ef16601c38666f8b6f5371a8",
+      "fetched_at_utc": "2026-11-14T17:49:20.286592+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2010,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "bdd79a66062c0000e252f951006d8eb0809852d50fe5ff31c5be269a1961f6c5",
+      "fetched_at_utc": "2026-11-14T17:49:22.111626+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2010,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "21fedb828ca91e7e6b217e38bf8ccbdf22bc906575e4bf2708d497aaa60cb06a",
+      "fetched_at_utc": "2026-11-14T17:49:23.715947+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2010,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "40156c2bc59d9cd62b0df1c01fbe27c4a6c100bdca89684739964641e57782a7",
+      "fetched_at_utc": "2026-11-14T17:49:25.199513+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2010,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "425a2e66520dfc8fc4b30afb7e6b484e5a428e29a6adbbf4c5390f69d6804ef3",
+      "fetched_at_utc": "2026-11-14T17:49:26.567242+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2010,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "03dc66b18d1d4838b50d4d886c81fdec60244bc371813b45d563f0be105b3875",
+      "fetched_at_utc": "2026-11-14T17:49:28.022440+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2010,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "d5b9aabadbc8e5af6e34694f82d1c4b25aaeae208230d75a6c3fa5b009f64e5e",
+      "fetched_at_utc": "2026-11-14T17:49:29.403577+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2010,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "3266f780df079d28fec1bd49cf818f5280180f690b9ef7c63bf331ce38e8a8e6",
+      "fetched_at_utc": "2026-11-14T17:49:30.175149+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2011,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "77efc75f406faed71c9ba98195ae23e7d8099b70d43b3b72483d69703e7c67d2",
+      "fetched_at_utc": "2026-11-14T17:49:31.646665+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2011,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "fa1bd9d5fbf52c31672f355141c53cde3fe8f404d259821ade7fea8be128b339",
+      "fetched_at_utc": "2026-11-14T17:49:33.157574+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2011,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "ae8c906eb302bb2542811f3638668f3c51edbce09ee74908136f554e88a4e28a",
+      "fetched_at_utc": "2026-11-14T17:49:34.597006+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2011,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "25146428966db1f5b20b83195788b71b57583537c67c2c07df2c14b67f499bed",
+      "fetched_at_utc": "2026-11-14T17:49:36.136803+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2011,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "e8315cbca92b95412405c04f41ea66efdae817a83b55a46a9a0a891a94367a48",
+      "fetched_at_utc": "2026-11-14T17:49:37.508649+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2011,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "7eec5c42f3ab45b429bee61f168185469343f0b421b3c43756566cfaaeade71d",
+      "fetched_at_utc": "2026-11-14T17:49:38.562903+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2012,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "f672d5938403231afec6a7c880e143156ff1d53270e517c841182dfe95d7c559",
+      "fetched_at_utc": "2026-11-14T17:49:40.045619+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2012,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "b738838a1292aadd7ecbe8940bbc06be5d1c89d37fe9b3fe3131b99989f88774",
+      "fetched_at_utc": "2026-11-14T17:49:41.840289+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2012,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "f146079a591a82f16e2a77f25eb8a1d9b7defa33c611738c8c8ba2b02cbad17a",
+      "fetched_at_utc": "2026-11-14T17:49:43.414019+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2012,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "dbd356559c0b6a68d7f4c4b904b39be859ce898ada409e935a3fab456593862f",
+      "fetched_at_utc": "2026-11-14T17:49:45.122889+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2012,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "2ce83e2513a032217967e795f1843ff65b2ac0aad24c9af36cda8b4c126f9f0e",
+      "fetched_at_utc": "2026-11-14T17:49:46.546894+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2012,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "25c95c0263358dbb4aa32da195c672d5f88087b901b8e47a6c3aa0f81ff22bd5",
+      "fetched_at_utc": "2026-11-14T17:49:47.905658+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2012,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "2cb3c3a0ab82c81bbc89a01883f9af307c07facee9ee1c7cb598584252d8c5eb",
+      "fetched_at_utc": "2026-11-14T17:49:48.813381+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2013,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "7e69495ab65e5ec85fd4668526ad8ac5d9275567016322dded14968f490db587",
+      "fetched_at_utc": "2026-11-14T17:49:50.300420+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2013,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "c457b8f81872148d82db19191064564efe5ea87213693b4bcd86c080531acc74",
+      "fetched_at_utc": "2026-11-14T17:49:51.814136+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2013,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "25e1818df5145e358826693358d6412bfdaae6fea8cc6a937934bdde70b04712",
+      "fetched_at_utc": "2026-11-14T17:49:53.228405+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2013,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "bc00b1d0beb1044aabf0d5ed5eda7a2ab6d75899624c45e73b5e7c11cd3e3c31",
+      "fetched_at_utc": "2026-11-14T17:49:54.756287+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2013,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "bbbf72fecb160fa5322dd6fe800c69a9b910746d9dddfb45dd0d41b4bb860d93",
+      "fetched_at_utc": "2026-11-14T17:49:56.103460+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2013,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "2262485770708aa09be39661c0116f3bf7d674af02d1f187bc42b8fe1100a21a",
+      "fetched_at_utc": "2026-11-14T17:49:57.677893+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2013,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "b03c71bef29a7f3716cf2f17d9b6ecc1c856726aab73375e3c620b8a99f87e73",
+      "fetched_at_utc": "2026-11-14T17:49:59.140721+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2013,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "75d4b5c822da66499f2376d7e5158e30af05c0ce4744fdf9ac89e57313beadd9",
+      "fetched_at_utc": "2026-11-14T17:50:00.142148+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2014,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "d4748a9c2f5a05016ac1cd6b793b7063b856c5e3a3cd58662b8d136ed09ad051",
+      "fetched_at_utc": "2026-11-14T17:50:01.594819+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2014,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "227dacc237bc52901e313ed779ef570fc1971fa61288672222ff95e55c89935d",
+      "fetched_at_utc": "2026-11-14T17:50:02.946306+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2014,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "95d10b80d3f02bf6fdc1acf5c0b0f8c5f9d851bb886eedb27854163ca0049ff6",
+      "fetched_at_utc": "2026-11-14T17:50:04.444749+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2014,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "70c4c2e30ed4c1df57f8d6589d6b1170d7699087f76d733fb9551022a753835e",
+      "fetched_at_utc": "2026-11-14T17:50:05.432432+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2014,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "232f078397468bc3957d63356bc6949333f41ce0bb02383b72b96f41c73a3f69",
+      "fetched_at_utc": "2026-11-14T17:50:06.838351+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2014,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "356d36fac14be18b148e427f8e4fc717257113308c30aacf49f957cb2f4f04cf",
+      "fetched_at_utc": "2026-11-14T17:50:08.167102+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2014,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "7e0052221a0c99145d3212af99f274c97e14fce51c534af4ce58441979f84e64",
+      "fetched_at_utc": "2026-11-14T17:50:09.622596+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2014,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "33387985edef67213c6295f94d10a33bbf59cf4552d51823c566cc3df67a2655",
+      "fetched_at_utc": "2026-11-14T17:50:10.636888+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2015,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "38805f5ebc0530c28d0b5bfc0533b48ba72dadb22d7d2fd2d6e606c29fd6c06a",
+      "fetched_at_utc": "2026-11-14T17:50:12.160767+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2015,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "17d040e068425fe7c005ef11b0cafc56a331b53eb4deb2df7ccc40a7ebec680d",
+      "fetched_at_utc": "2026-11-14T17:50:13.560515+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2015,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "7c38d63b3d62e410918d87f4260bbe64677f62fc702634db66067c27b7a88cdc",
+      "fetched_at_utc": "2026-11-14T17:50:15.025563+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2015,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "8a371d87e50e456a5937839a1d2ff5b91c1ad64922f3f1f2ca267dc1510d647a",
+      "fetched_at_utc": "2026-11-14T17:50:16.381130+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2015,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "d8ff6a9c72a278f3fe10812831ae8b51e95a21fcbc50cf9ed8d9e3cb796453e7",
+      "fetched_at_utc": "2026-11-14T17:50:17.410536+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2015,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "f83a787aab5ba0c266109d2da27a2fe2da5acd45df555a2c56242e173c628ec6",
+      "fetched_at_utc": "2026-11-14T17:50:18.775978+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2015,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "1f399ad130d3e35d413894f54ec357df06b3ff005245a9ced8ee2dcc56e39a32",
+      "fetched_at_utc": "2026-11-14T17:50:20.292041+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2015,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "ca144a14d19ba4d43fef2c7b7b58566316a8ba36a5b100bf5a864b308aec63a2",
+      "fetched_at_utc": "2026-11-14T17:50:21.665841+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2016,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "a5678c046639d2294821ee70f011f1f4e0c4ecffb33227dd122b7d2f167465dd",
+      "fetched_at_utc": "2026-11-14T17:50:23.070383+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2016,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "dccbe477f974397592760d215ab1e723ad85aeb2d722343bc093f261ab75abea",
+      "fetched_at_utc": "2026-11-14T17:50:24.667980+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2016,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "d1a09d1f35d240f86ff7360c06f485eff9bb954ae2963c2789e61e44ab891d63",
+      "fetched_at_utc": "2026-11-14T17:50:26.031347+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2016,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "a20019f3458c72413c933fc1fa297377116cbe7ae845d0a37b484316666ff873",
+      "fetched_at_utc": "2026-11-14T17:50:27.534249+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2016,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "59f86894374c0593372d0dee66a67c99a5f0a819d981b54ff153b6e8600a4cb8",
+      "fetched_at_utc": "2026-11-14T17:50:28.958008+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2016,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "dd591e99fd32c29bafec20d1efb3932bd7c4a62fea606c18b3728fa11a07ff9d",
+      "fetched_at_utc": "2026-11-14T17:50:30.436819+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2016,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "920e2dc9d0820bc5ffa66fdbe362dd2ebcd0814344434c6059564627de044a02",
+      "fetched_at_utc": "2026-11-14T17:50:31.878479+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2016,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "502e7068e73c2a8b0e12cd2bd6c528d269708d0f378934555101b14bd207cb92",
+      "fetched_at_utc": "2026-11-14T17:50:32.934009+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2017,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "6c46c07c2416d8a386031edf06df3e4ca715027bf8855337506f07f468c9cb09",
+      "fetched_at_utc": "2026-11-14T17:50:34.290292+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2017,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "61532fd4daa53283cde85727324e0ba51b46168d559390c1150f7ccdadb2c558",
+      "fetched_at_utc": "2026-11-14T17:50:35.781696+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2017,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "cac8eeac4414e3a4a523a41192ab96799459fe34c8fccffa317b9ebe6abaeb16",
+      "fetched_at_utc": "2026-11-14T17:50:36.842907+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2017,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "d820fc38801a8a89535241e8ce8552e13989e89a8fc92f669df152e12e48a283",
+      "fetched_at_utc": "2026-11-14T17:50:38.310975+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2017,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "5446f2a1d3f6f52cf65a40ad68c4a95f8d407be4cc12235a81ab8ab32e4f1694",
+      "fetched_at_utc": "2026-11-14T17:50:39.572960+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2017,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "fb3cc8863af81b12cfaf8718ba090a781a91a8d6b3f3965c29354a9fd01665f4",
+      "fetched_at_utc": "2026-11-14T17:50:40.987605+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2017,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "0dcdb467b5877c6c5ad75f7f85e73fbafce14f7fc32648912b62b989c624d0d4",
+      "fetched_at_utc": "2026-11-14T17:50:42.493969+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2017,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "8e7abfbe07fe367025acdcd9c6f58fc5bf9db2706efa1c6a23eaf3c158205b23",
+      "fetched_at_utc": "2026-11-14T17:50:43.855846+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2017,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 9
+      },
+      "body_sha256": "30170d253f28d79d133f9d791c3a94f08a5a3b0aebde04e908bed1e51094c69c",
+      "fetched_at_utc": "2026-11-14T17:50:44.803280+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2018,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "fe9c27315a8ba95995270d54aa1619e57a62e2f00053424c6ded5fc5a81244d2",
+      "fetched_at_utc": "2026-11-14T17:50:46.188100+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2018,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "4b1c08d37520f24bf3f80697158c2b4279720446a51219b98df9bd8e8adcc4e3",
+      "fetched_at_utc": "2026-11-14T17:50:47.556623+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2018,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "1009a8933564b7af86bc73bb6b59bdd9ddb45fa1f6391a2d2083275ab14cd7d7",
+      "fetched_at_utc": "2026-11-14T17:50:49.535573+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2018,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "e59379cd20d37ec22a2ab1e3263f2286e868957dfdd6020fc49d5f3a863e53a4",
+      "fetched_at_utc": "2026-11-14T17:50:50.943552+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2018,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "ce71f5fae92c142f06798bcdad77ef1d1bdca7c74f0d2a00dc0adfe0848903dd",
+      "fetched_at_utc": "2026-11-14T17:50:52.258945+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2018,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "d74e2cf8496fee156e88720d133e29074d5e21cba815abce4386eb62baa369e7",
+      "fetched_at_utc": "2026-11-14T17:50:53.628831+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2018,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "707788c142dc1d1f8187290143ce46664da97b9abb3566728c784dffa011a8f6",
+      "fetched_at_utc": "2026-11-14T17:50:54.973355+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2018,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "75e702a0f731ca31b438a8c33ef3c1bdbaafed3015fda27f71e5a2838c06f6af",
+      "fetched_at_utc": "2026-11-14T17:50:56.031737+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2019,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "cc72f9a7dc1367d332f2a5934cfba145dc337837c3f9f71133b6e8aab267ba5d",
+      "fetched_at_utc": "2026-11-14T17:50:57.184971+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2019,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "47428c596ff4d51625a7243f2f2b0bcfee84c09a197fb4231679f7012342c888",
+      "fetched_at_utc": "2026-11-14T17:50:58.581319+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2019,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "d3fa8971718973c2117bd9128ed69f5641a48a1cad16905b176d86f6f1d367df",
+      "fetched_at_utc": "2026-11-14T17:51:00.087399+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2019,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "fa820a0d00dad42fee262bec2e138618a7eb83d41d6e67c4c3ffc873e09cc504",
+      "fetched_at_utc": "2026-11-14T17:51:01.530384+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2019,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "e47a1299dd8c235c18756b9ecd0599158ba301839664b675326f2945598c20c2",
+      "fetched_at_utc": "2026-11-14T17:51:03.006075+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2019,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "7c604b794ba7192804de9d9b13abf8b3917b1ba8cf0660d763a461a1bcd6e7a5",
+      "fetched_at_utc": "2026-11-14T17:51:04.369815+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2019,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "562702a12d35d908826291a0ef9e2d7ea32fd1be8ffd2c1ac151288df157d985",
+      "fetched_at_utc": "2026-11-14T17:51:05.793819+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2019,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "b95747dc2afb2af0791082747922fd4beb31273ee483c183598c76d60179a1e9",
+      "fetched_at_utc": "2026-11-14T17:51:07.259861+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2019,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 9
+      },
+      "body_sha256": "db3d095093d9a85cca46bb16a4667c033ae7a8dd939c9ee997622c151fcfd083",
+      "fetched_at_utc": "2026-11-14T17:51:08.677353+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2020,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "4e3412d1d9544295214847ac305950a819639b756d361fa93f579f3facbff4e3",
+      "fetched_at_utc": "2026-11-14T17:51:09.768852+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2020,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "158c63dede563fa6cf063faf2752d1a8eb0dad2222662b22762e97e4f5ff75fe",
+      "fetched_at_utc": "2026-11-14T17:51:11.345411+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2020,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "59d0564022b2466372f63dbca50cc6c345f2f1305bc78c76581bbbd719eb079d",
+      "fetched_at_utc": "2026-11-14T17:51:12.782491+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2020,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "3eaf1b3e0ecb0ce6ee2a0f9978db98b330b10253c79a64be0d4916bc764ca7db",
+      "fetched_at_utc": "2026-11-14T17:51:14.300508+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2020,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "39c7a49bb29ec31d04d85b2e62a9b15281dccc6b9f59714c34dc9024fcb30f5f",
+      "fetched_at_utc": "2026-11-14T17:51:15.663714+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2020,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "69517f19e9f1a468db96599049540b38d78c85d4478460c924ec8bc0695bf303",
+      "fetched_at_utc": "2026-11-14T17:51:17.065284+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2020,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "c99298ebed1f9380bce376a737763b5cd31747bdecb2b4c3c0b7ef64f00051e2",
+      "fetched_at_utc": "2026-11-14T17:51:18.564755+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2020,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "6ffc7a19c7261ab6dba4a98da5b66b2437f27b90400c9a7d562de08532b0453f",
+      "fetched_at_utc": "2026-11-14T17:51:19.722468+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2020,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 9
+      },
+      "body_sha256": "909991bd288a9314a182b25b124575d7fb2655672f5948520ba1183bb5588c3f",
+      "fetched_at_utc": "2026-11-14T17:51:20.696061+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2020,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 10
+      },
+      "body_sha256": "13b133fdd90dfb68e034f49de8edf8bee5759290817e945dddf6103218e12aba",
+      "fetched_at_utc": "2026-11-14T17:51:22.858370+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "0e444b9c37f52e5a77dad09c69cca7299307a22d4bcc11067e0849a7a1093e58",
+      "fetched_at_utc": "2026-11-14T17:51:23.985286+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "06ad062a1d0a578cf3edc26cbe4937faf8e5e769c2ab48f6bb4a8a77bee22fb5",
+      "fetched_at_utc": "2026-11-14T17:51:25.347176+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "5aabf015269b02212ea1230b70f75081f7da963ba6867e009a2f01945e4ac633",
+      "fetched_at_utc": "2026-11-14T17:51:26.878605+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "e0d8d40014df4a70672521f5dfa0990f6c09f2c02ba65f282fd2ab1612f45a17",
+      "fetched_at_utc": "2026-11-14T17:51:28.309683+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "ff166c5db2631c28ee7aef6006153f6922a4efd115d05058de05292c039e316b",
+      "fetched_at_utc": "2026-11-14T17:51:29.751444+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "968626730e82a5864897309ef99347b82204085a639cbfdc31f8ce16ba6b62d1",
+      "fetched_at_utc": "2026-11-14T17:51:31.254536+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "c875ff861dcddeab1154a0196082e6b79eddcb4960cc41e502dea8b9d59285d9",
+      "fetched_at_utc": "2026-11-14T17:51:32.296527+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "1d99badafa1fba9cb61db828e1852ad3fcffcbf4bae38d730480958f65e61033",
+      "fetched_at_utc": "2026-11-14T17:51:33.684824+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 9
+      },
+      "body_sha256": "d9ffae2b6f16fc171fa3f9fc56ae1db252b88061f241bb4ce2281ccb13f40ac5",
+      "fetched_at_utc": "2026-11-14T17:51:35.174409+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 10
+      },
+      "body_sha256": "6ba49a07e42c8a0787eff3c10cad038afd974d3ae586660ab0c3f96a906165a7",
+      "fetched_at_utc": "2026-11-14T17:51:36.555609+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 11
+      },
+      "body_sha256": "83c2562df772d1bacd8aef6eaf45c5387332bdc6d4d70a52f2520941e7367218",
+      "fetched_at_utc": "2026-11-14T17:51:37.554648+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 12
+      },
+      "body_sha256": "5ce1e75b8e2e29be07d4986037bb34e98f3e61541e4ec6490f4024ec1dfa92a0",
+      "fetched_at_utc": "2026-11-14T17:51:38.978839+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2021,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 13
+      },
+      "body_sha256": "3b19892aaa0a70a2a7e8ab501579c09c6dfa33f5d97f55d91216af562da03c6c",
+      "fetched_at_utc": "2026-11-14T17:51:40.305477+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2022,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "c849ae6a41e4497cba509e41d1d0179991e9100be99f0b97873380c7729f2e89",
+      "fetched_at_utc": "2026-11-14T17:51:41.768390+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2022,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "0e3a306794b3d7d11c2fb3579c8ffc2094e55cedbc77beffdcd2056ea4620c6f",
+      "fetched_at_utc": "2026-11-14T17:51:43.157511+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2022,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "2c53bb93439e86f36372579499ae968b30b8fb3ae891588499904fce7aaa8632",
+      "fetched_at_utc": "2026-11-14T17:51:44.249240+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2022,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "4c616be1a1637f56607055cfed4784c0e34eb6f1f9a45e53efca006c639426db",
+      "fetched_at_utc": "2026-11-14T17:51:45.721724+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2022,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "024fba9bd7e1dae65162138eac68269925602d4140442007fc7b83578992e346",
+      "fetched_at_utc": "2026-11-14T17:51:47.158569+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2022,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "7028ef5ad1d45b8d3deef9711c4d3eca498b85364818b0c052b7d3002e8d7d90",
+      "fetched_at_utc": "2026-11-14T17:51:48.613211+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2022,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "d524c0bf97497a997e3c787e4bc8734de48add01a1033066dfaa8b52c3d4f113",
+      "fetched_at_utc": "2026-11-14T17:51:49.991864+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2022,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "2c8d5d79d68308687158ffe7756d0079f1c6d1151ad343a87f06ba4fda27799f",
+      "fetched_at_utc": "2026-11-14T17:51:51.086945+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2022,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 9
+      },
+      "body_sha256": "4ef9062e4200688d31fcf374779778aa8f23711ac63e738a268412a54b8e1b5f",
+      "fetched_at_utc": "2026-11-14T17:51:52.547922+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2022,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 10
+      },
+      "body_sha256": "8fef9778426064e080d988d8c46c2e37fdf9d68411cc7a28e695f2c0b1c7f8bc",
+      "fetched_at_utc": "2026-11-14T17:51:54.805746+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2022,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 11
+      },
+      "body_sha256": "d391c97580f83d08ea287284ca747f0291ac7b22dee6b1e3ef7fb74a70ee4cb1",
+      "fetched_at_utc": "2026-11-14T17:51:56.233769+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2023,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "2d342e109770302592e73efd7211b7e51fc68154ff760b3f421e1f112dfab43e",
+      "fetched_at_utc": "2026-11-14T17:51:57.649303+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2023,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "783b1f2fce96f48ed2cbee3357ec9c66a92c56a30a0d9b62156f8faacb5dc82d",
+      "fetched_at_utc": "2026-11-14T17:51:58.671752+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2023,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "060a0a14fbf8af2c20824302b66718f1421463f2ba77b074ba40ca4eb34086e1",
+      "fetched_at_utc": "2026-11-14T17:51:59.723839+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2023,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "7e1f6009587693cdc1889b099803a1569c57cecd394ce16aee217ab127f73530",
+      "fetched_at_utc": "2026-11-14T17:52:00.756947+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2023,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "002183e8ff2bd9e90fa8724b3b7ab2b0f627184051010559fe3cf3703fa5298c",
+      "fetched_at_utc": "2026-11-14T17:52:02.211865+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2023,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "75f452348d7bb145175a8b0b01a87c47b307542b6ccd96ced88cdbd9a47a6445",
+      "fetched_at_utc": "2026-11-14T17:52:03.686421+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2023,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "fd8b31f05df219555ae9911e484214138d90aef153d5b5b92e8a252065b54ba7",
+      "fetched_at_utc": "2026-11-14T17:52:05.355840+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2023,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "833633f3fa2bc212902e688ff659eb12b5b57877f685fb57713f0142a602f162",
+      "fetched_at_utc": "2026-11-14T17:52:06.754820+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2023,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 9
+      },
+      "body_sha256": "77ee3c6fc2346bbd19b3a077893cf9e75746813c9135d0ca763f486ece4441af",
+      "fetched_at_utc": "2026-11-14T17:52:08.100302+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2023,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 10
+      },
+      "body_sha256": "bf1dac6a6e811d2f42d1600d85f03d76f4ac0216d8f78625132422115ce356f9",
+      "fetched_at_utc": "2026-11-14T17:52:09.097142+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2024,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "42510e4f9a52fa868b46ba9651063f1f298cf5804a4b5b59c46fd3b2656b5485",
+      "fetched_at_utc": "2026-11-14T17:52:10.497005+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2024,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "35588c7f0f6b0d5f282335e877e78463e97921ffea07999f1f5485f7a99d22da",
+      "fetched_at_utc": "2026-11-14T17:52:11.934456+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2024,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "a2db5be9ec0374319e24a1d24eaa34ce10339973092e095a83dca438c77f2541",
+      "fetched_at_utc": "2026-11-14T17:52:12.955415+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2024,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "7417c655ec74b7703c6f229d513858048408701fcf407c1e241726d8be83071c",
+      "fetched_at_utc": "2026-11-14T17:52:14.075208+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2024,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "f9f895a95c7e3f03e7cae77b79a6ffc19b17a4aa1ee12fbb73f37ca6d1509fb8",
+      "fetched_at_utc": "2026-11-14T17:52:15.579875+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2024,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "239645919b62dcbd448cadbf116b08f6f0cb3279fa9acd5930f27dd1327cf26c",
+      "fetched_at_utc": "2026-11-14T17:52:16.942960+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2024,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "67c968136157e113cecf0576cb57d13592af005d1683a18d53b25438c4b24b54",
+      "fetched_at_utc": "2026-11-14T17:52:17.959985+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2024,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "485612a4083b99d75ead0bc88679c76209c07cf116b09009820be4751cbfe90f",
+      "fetched_at_utc": "2026-11-14T17:52:18.965882+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2024,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 9
+      },
+      "body_sha256": "70a2b13d9002debfbb5ee3f31f6bb56588b0b27aca9ac27f83ea13ce0c26494d",
+      "fetched_at_utc": "2026-11-14T17:52:19.907569+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2024,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 10
+      },
+      "body_sha256": "fdf5b75bd781fd5e9a39f54e8f2bdf7a116cafdd706114103d2714c218c5ca0e",
+      "fetched_at_utc": "2026-11-14T17:52:21.335840+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2024,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 11
+      },
+      "body_sha256": "bda1e87d97b861c63f24908434c07e63a4ad09960ba1fd1d7e6264f944477258",
+      "fetched_at_utc": "2026-11-14T17:52:22.302609+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 1
+      },
+      "body_sha256": "344fcd3a5a3ff30e17c02ba0f0b801b4c660a740e5e9b6c8a485d882dbb98c96",
+      "fetched_at_utc": "2026-11-14T17:52:23.763794+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 2
+      },
+      "body_sha256": "8bd89b58bd810188d46e27b53e871cd735f2ab143c45c6da5c6b0b41a71b437f",
+      "fetched_at_utc": "2026-11-14T17:52:25.187677+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 3
+      },
+      "body_sha256": "a5f37a9b7c59f976e4271f75b7bbb38c76fb9a7ef31ed18edd4507a7d772a409",
+      "fetched_at_utc": "2026-11-14T17:52:26.616822+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 4
+      },
+      "body_sha256": "5ce4140038b38b38490c3d81c342650bfb1e12cfb419c4671f2ef931fe22aa05",
+      "fetched_at_utc": "2026-11-14T17:52:28.347159+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 5
+      },
+      "body_sha256": "ac909d720abb67e825dd2688a7fee8790bebd6c09d5121e265345faeffadbc70",
+      "fetched_at_utc": "2026-11-14T17:52:29.757750+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 6
+      },
+      "body_sha256": "178b89b23f43755d9798607af0b41ce15f5475f2a2dd039ec69c67a52a5fceaf",
+      "fetched_at_utc": "2026-11-14T17:52:31.094024+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 7
+      },
+      "body_sha256": "f5aa490d66a89a73841fb343c2a3b0a5046756ec77b1a2b181ecd8738eecfc95",
+      "fetched_at_utc": "2026-11-14T17:52:32.135911+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 8
+      },
+      "body_sha256": "d1c976bf655454a91f50c49850cb7593f06fd86e39d6723e06b653e76568baf1",
+      "fetched_at_utc": "2026-11-14T17:52:33.575588+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 9
+      },
+      "body_sha256": "18ecc4443e3b5aed1da8823cf95faac5262a18ff5cbf3dfb2a75ef42ef04df4c",
+      "fetched_at_utc": "2026-11-14T17:52:34.645802+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 10
+      },
+      "body_sha256": "3401419c28dd6d0c75336a3e20d489a825d8402fbacdcafa6dd63a7c52d1e58b",
+      "fetched_at_utc": "2026-11-14T17:52:35.992217+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 11
+      },
+      "body_sha256": "62657b39ee78777d1804befb832fcf9f98bef3eb851f75fbf5acdcec7eb882b0",
+      "fetched_at_utc": "2026-11-14T17:52:37.404331+00:00"
+    },
+    {
+      "query": {
+        "filter": "primary_location.source.id:S86033158|S207023548|S27455496|S2504380752|S2531583244|S4210196583,publication_year:2025,type:article",
+        "select": "id,title,publication_year,publication_date,type,primary_location,topics,abstract_inverted_index,referenced_works",
+        "sort": "openalex:asc",
+        "per_page": 100,
+        "page": 12
+      },
+      "body_sha256": "c2acd71542bebcb003df7ba68bb1b24dafec8a34b186644e42805c9dcd0e797f",
+      "fetched_at_utc": "2026-11-14T17:52:38.358682+00:00"
+    }
+  ],
+  "files": {
+    "works.parquet": "43ebe0d3b322eed1b61b59e3670e06cbacf92e3f4cbdc44a3e6003d1fd60dcaa",
+    "assignments.parquet": "f3358c90d8954ab2b3fcf175c18f0a692cb119d783d67f8c7d62e71f114beedc"
+  }
+}

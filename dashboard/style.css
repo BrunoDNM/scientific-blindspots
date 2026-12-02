@@ -1,0 +1,52 @@
+.stApp {
+  --paper: #f7f6fc;
+  --ink: #24213a;
+  --accent: #5747af;
+  --rule: #dcd8ef;
+  font-family: "Work Sans", system-ui, sans-serif;
+}
+
+[data-testid="stMainBlockContainer"] {
+  max-width: 1160px;
+  padding-top: 3.6rem;
+}
+
+[data-testid="stHeading"] h1 {
+  color: var(--ink);
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(2.75rem, 6vw, 5.4rem);
+  font-weight: 400;
+  line-height: 0.99;
+  letter-spacing: -0.055em;
+  padding-bottom: 0.35rem;
+}
+
+[data-testid="stHeading"] h2,
+[data-testid="stHeading"] h3 {
+  letter-spacing: -0.035em;
+}
+
+[data-testid="stMetric"] {
+  border-top: 2px solid var(--accent);
+  padding-top: 0.85rem;
+}
+
+[data-testid="stMetricValue"] {
+  font-variant-numeric: tabular-nums;
+}
+
+[data-testid="stRadio"] > div[role="radiogroup"] {
+  border-bottom: 1px solid var(--rule);
+  gap: 1.3rem;
+  flex-wrap: wrap;
+  padding: 0.75rem 0 0.85rem;
+}
+
+[data-testid="stParagraphContainer"] p {
+  max-width: 78ch;
+}
+
+@media (max-width: 640px) {
+  [data-testid="stMainBlockContainer"] { padding-top: 2rem; }
+  [data-testid="stRadio"] > div[role="radiogroup"] { gap: 0.5rem 1rem; }
+}

@@ -1,0 +1,48 @@
+[data]
+start_year = 2005
+end_year = 2025
+page_size = 100
+max_requests = 220
+pause_seconds = 0.27
+work_type = "article"
+sources = [
+    { id = "S86033158", title = "PLOS Computational Biology" },
+    { id = "S207023548", title = "Neural Computation" },
+    { id = "S27455496", title = "Journal of Computational Neuroscience" },
+    { id = "S2504380752", title = "EPJ Data Science" },
+    { id = "S2531583244", title = "Journal of Complex Networks" },
+    { id = "S4210196583", title = "Journal of Computational Social Science" },
+]
+
+[experiment]
+seeds = [31, 59, 83]
+window = 3
+topic_minimum_works = 5
+topic_minimum_score = 0.10
+sensitivity_scores = [0.05, 0.20]
+sensitivity_exclude_source = "S86033158"
+panel_transfer = [
+    ["S86033158", "S207023548", "S27455496"],
+    ["S2504380752", "S2531583244", "S4210196583"],
+]
+train_first_cutoff = 2010
+negative_ratio = 15
+controlled_negative_ratio = 10
+budgets = [25, 50, 100]
+primary_budget = 50
+bootstrap_draws = 500
+epochs = 28
+primary_horizon = 3
+rolling_cutoffs = [2018, 2019, 2020]
+
+[protocol."1"]
+validation = 2019
+test = 2022
+
+[protocol."3"]
+validation = 2019
+test = 2022
+
+[protocol."5"]
+validation = 2015
+test = 2020

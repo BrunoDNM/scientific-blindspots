@@ -1,0 +1,387 @@
+topic_id,topic,field_id,field,subfield_id,subfield,works,recent_works,previous_works
+T10005,Ecology and Vegetation Dynamics Studies,23,Environmental Science,2309,Nature and Landscape Conservation,24,11,3
+T10009,Dementia and Cognitive Impairment Research,27,Medicine,2738,Psychiatry and Mental health,6,1,1
+T10012,Genetic diversity and population structure,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,26,11,5
+T10015,Genomics and Phylogenetic Studies,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,405,97,50
+T10023,Schizophrenia research and treatment,27,Medicine,2738,Psychiatry and Mental health,12,5,5
+T10028,Topic Modeling,17,Computer Science,1702,Artificial Intelligence,6,1,4
+T10031,T-cell and B-cell Immunology,24,Immunology and Microbiology,2403,Immunology,65,22,9
+T10036,Advanced Neural Network Applications,17,Computer Science,1707,Computer Vision and Pattern Recognition,30,18,4
+T10038,Tuberculosis Research and Epidemiology,27,Medicine,2725,Infectious Diseases,29,13,2
+T10041,COVID-19 Clinical Research Studies,27,Medicine,2725,Infectious Diseases,8,8,0
+T10042,Neural and Behavioral Psychology Studies,28,Neuroscience,2805,Cognitive Neuroscience,171,66,40
+T10044,Protein Structure and Dynamics,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,700,112,98
+T10052,Medical Image Segmentation Techniques,17,Computer Science,1707,Computer Vision and Pattern Recognition,9,4,2
+T10054,Parallel Computing and Optimization Techniques,17,Computer Science,1708,Hardware and Architecture,6,1,1
+T10056,Neurotransmitter Receptor Influence on Behavior,28,Neuroscience,2804,Cellular and Molecular Neuroscience,40,11,5
+T10057,Face and Expression Recognition,17,Computer Science,1707,Computer Vision and Pattern Recognition,43,5,15
+T10062,MicroRNA in disease regulation,13,"Biochemistry, Genetics and Molecular Biology",1306,Cancer Research,43,8,11
+T10064,Complex Network Analysis Techniques,31,Physics and Astronomy,3109,Statistical and Nonlinear Physics,536,181,170
+T10066,Gut microbiota and health,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,62,27,17
+T10077,Neuroscience and Neuropharmacology Research,28,Neuroscience,2804,Cellular and Molecular Neuroscience,271,41,40
+T10082,HIV/AIDS Research and Interventions,27,Medicine,2725,Infectious Diseases,15,7,4
+T10086,Alzheimer's disease research and treatments,28,Neuroscience,2804,Cellular and Molecular Neuroscience,36,12,1
+T10091,Malaria Research and Control,27,Medicine,2739,"Public Health, Environmental and Occupational Health",62,23,10
+T10094,Epilepsy research and treatment,27,Medicine,2728,Clinical Neurology,61,19,16
+T10100,Metaheuristic Optimization Algorithms Research,17,Computer Science,1702,Artificial Intelligence,6,1,2
+T10101,Cloud Computing and Resource Management,17,Computer Science,1710,Information Systems,5,2,2
+T10102,scientometrics and bibliometrics research,33,Social Sciences,3309,Library and Information Sciences,33,6,13
+T10106,Autism Spectrum Disorder Research,28,Neuroscience,2805,Cognitive Neuroscience,11,5,2
+T10108,Electoral Systems and Political Participation,33,Social Sciences,3320,Political Science and International Relations,11,7,3
+T10112,HIV Research and Treatment,24,Immunology and Microbiology,2406,Virology,118,18,20
+T10114,"Balance, Gait, and Falls Prevention",36,Health Professions,3612,"Physical Therapy, Sports Therapy and Rehabilitation",12,3,2
+T10118,SARS-CoV-2 and COVID-19 Research,27,Medicine,2725,Infectious Diseases,31,31,0
+T10120,Bacterial Genetics and Biotechnology,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,121,22,10
+T10123,DNA Repair Mechanisms,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,13,1,4
+T10127,"Banking stability, regulation, efficiency",20,"Economics, Econometrics and Finance",2003,Finance,6,0,3
+T10129,Glioma Diagnosis and Treatment,27,Medicine,2730,Oncology,6,2,2
+T10136,Statistical Methods and Inference,26,Mathematics,2613,Statistics and Probability,38,9,10
+T10143,Chronic Obstructive Pulmonary Disease (COPD) Research,27,Medicine,2740,Pulmonary and Respiratory Medicine,5,0,3
+T10147,Antibiotic Resistance in Bacteria,27,Medicine,2726,Microbiology (medical),21,9,4
+T10151,Hepatitis C virus research,27,Medicine,2721,Hepatology,16,2,3
+T10158,Cancer Immunotherapy and Biomarkers,27,Medicine,2730,Oncology,8,5,1
+T10166,Mosquito-borne diseases and control,27,Medicine,2739,"Public Health, Environmental and Occupational Health",31,17,9
+T10167,Influenza Virus Research Studies,27,Medicine,2713,Epidemiology,91,22,25
+T10169,Protein Kinase Regulation and GTPase Signaling,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,44,3,10
+T10174,Animal Behavior and Reproduction,11,Agricultural and Biological Sciences,1105,"Ecology, Evolution, Behavior and Systematics",19,3,2
+T10183,Breast Cancer Treatment Studies,13,"Biochemistry, Genetics and Molecular Biology",1306,Cancer Research,11,2,4
+T10184,Plant Molecular Biology Research,11,Agricultural and Biological Sciences,1110,Plant Science,30,3,6
+T10195,Antimicrobial Resistance in Staphylococcus,27,Medicine,2725,Infectious Diseases,10,2,2
+T10196,Pain Mechanisms and Treatments,27,Medicine,2737,Physiology (medical),8,2,1
+T10201,Speech Recognition and Synthesis,17,Computer Science,1702,Artificial Intelligence,6,0,2
+T10203,Recommender Systems and Techniques,17,Computer Science,1710,Information Systems,8,3,2
+T10207,Advanced biosensing and bioanalysis techniques,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,5,3,0
+T10211,Computational Drug Discovery Methods,30,"Pharmacology, Toxicology and Pharmaceutics",3002,Drug Discovery,171,44,34
+T10217,Cardiac electrophysiology and arrhythmias,27,Medicine,2705,Cardiology and Cardiovascular Medicine,75,28,18
+T10222,Genomics and Chromatin Dynamics,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,270,55,51
+T10241,Functional Brain Connectivity Studies,28,Neuroscience,2805,Cognitive Neuroscience,155,31,40
+T10243,Statistical Methods and Bayesian Inference,26,Mathematics,2613,Statistics and Probability,14,5,3
+T10244,Chaos control and synchronization,31,Physics and Astronomy,3109,Statistical and Nonlinear Physics,18,2,5
+T10249,Distributed Control Multi-Agent Systems,22,Engineering,2207,Control and Systems Engineering,27,6,6
+T10252,Microbial Natural Products and Biosynthesis,24,Immunology and Microbiology,2402,Applied Microbiology and Biotechnology,7,2,0
+T10258,Philosophy and Theoretical Science,12,Arts and Humanities,1211,Philosophy,13,2,2
+T10261,Genetic Associations and Epidemiology,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,90,37,10
+T10268,Developmental Biology and Gene Regulation,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,94,17,18
+T10269,Epigenetics and DNA Methylation,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,39,12,6
+T10270,Blockchain Technology Applications and Security,17,Computer Science,1710,Information Systems,5,2,3
+T10286,Information Retrieval and Search Behavior,17,Computer Science,1710,Information Systems,6,2,2
+T10288,Fractional Differential Equations Solutions,26,Mathematics,2611,Modeling and Simulation,7,3,1
+T10294,Cell death mechanisms and regulation,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,21,4,4
+T10298,Urban Transport and Accessibility,33,Social Sciences,3313,Transportation,5,3,2
+T10301,Mitochondrial Function and Pathology,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,31,3,8
+T10309,Acute Myeloid Leukemia Research,27,Medicine,2720,Hematology,6,1,2
+T10315,Decision-Making and Behavioral Economics,18,Decision Sciences,1800,General Decision Sciences,93,35,22
+T10320,Neural Networks and Applications,17,Computer Science,1702,Artificial Intelligence,438,73,68
+T10331,Video Surveillance and Tracking Methods,17,Computer Science,1707,Computer Vision and Pattern Recognition,5,1,0
+T10334,"Hearing, Cochlea, Tinnitus, Genetics",28,Neuroscience,2809,Sensory Systems,51,11,8
+T10336,Cancer Cells and Metastasis,27,Medicine,2730,Oncology,27,8,7
+T10342,Circadian rhythm and melatonin,28,Neuroscience,2807,Endocrine and Autonomic Systems,73,20,8
+T10345,Hematopoietic Stem Cell Transplantation,27,Medicine,2720,Hematology,10,1,4
+T10371,Immune Response and Inflammation,24,Immunology and Microbiology,2403,Immunology,10,0,2
+T10375,Pharmacogenetics and Drug Metabolism,30,"Pharmacology, Toxicology and Pharmaceutics",3004,Pharmacology,11,4,0
+T10378,Advanced MRI Techniques and Applications,27,Medicine,2741,"Radiology, Nuclear Medicine and Imaging",14,2,6
+T10379,Cellular Mechanics and Interactions,13,"Biochemistry, Genetics and Molecular Biology",1307,Cell Biology,184,49,48
+T10403,Phonetics and Phonology Research,32,Psychology,3205,Experimental and Cognitive Psychology,8,2,4
+T10407,Lipid Membrane Structure and Behavior,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,61,10,9
+T10410,COVID-19 epidemiological studies,26,Mathematics,2611,Modeling and Simulation,111,108,1
+T10416,Traumatic Brain Injury Research,27,Medicine,2728,Clinical Neurology,5,2,1
+T10422,Angiogenesis and VEGF in Cancer,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,17,4,3
+T10423,Neurobiology and Insect Physiology Research,28,Neuroscience,2804,Cellular and Molecular Neuroscience,91,24,16
+T10427,Visual perception and processing mechanisms,28,Neuroscience,2805,Cognitive Neuroscience,455,101,75
+T10429,EEG and Brain-Computer Interfaces,28,Neuroscience,2805,Cognitive Neuroscience,83,9,25
+T10432,DNA and Nucleic Acid Chemistry,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,25,6,4
+T10434,Chromosomal and Genetic Variations,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,52,2,8
+T10436,Anesthesia and Sedative Agents,27,Medicine,2703,Anesthesiology and Pain Medicine,7,2,2
+T10448,Memory and Neural Mechanisms,28,Neuroscience,2805,Cognitive Neuroscience,226,47,41
+T10452,Iron Metabolism and Disorders,27,Medicine,2720,Hematology,7,0,4
+T10456,Multi-Agent Systems and Negotiation,17,Computer Science,1702,Artificial Intelligence,5,2,3
+T10462,Reinforcement Learning in Robotics,17,Computer Science,1702,Artificial Intelligence,59,16,10
+T10465,Neurobiology of Language and Bilingualism,28,Neuroscience,2805,Cognitive Neuroscience,9,4,4
+T10482,Mathematical and Theoretical Epidemiology and Ecology Models,26,Mathematics,2604,Applied Mathematics,297,101,64
+T10486,Salmonella and Campylobacter epidemiology,11,Agricultural and Biological Sciences,1106,Food Science,5,2,1
+T10487,Plant and animal studies,11,Agricultural and Biological Sciences,1105,"Ecology, Evolution, Behavior and Systematics",9,4,1
+T10492,Microtubule and mitosis dynamics,13,"Biochemistry, Genetics and Molecular Biology",1307,Cell Biology,47,11,7
+T10493,Ion channel regulation and function,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,149,22,21
+T10494,Plant Virus Research Studies,11,Agricultural and Biological Sciences,1110,Plant Science,9,6,2
+T10497,Fungal and yeast genetics research,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,38,7,7
+T10498,Migraine and Headache Studies,27,Medicine,2728,Clinical Neurology,9,2,4
+T10500,Sparse and Compressive Sensing Techniques,17,Computer Science,1711,Signal Processing,35,6,6
+T10502,Advanced Memory and Neural Computing,22,Engineering,2208,Electrical and Electronic Engineering,86,13,15
+T10505,Pluripotent Stem Cells Research,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,16,2,1
+T10510,Stroke Rehabilitation and Recovery,27,Medicine,2742,Rehabilitation,5,3,0
+T10515,Cancer-related molecular mechanisms research,13,"Biochemistry, Genetics and Molecular Biology",1306,Cancer Research,15,8,6
+T10519,Advanced Proteomics Techniques and Applications,16,Chemistry,1607,Spectroscopy,32,11,8
+T10521,RNA and protein synthesis mechanisms,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,147,42,30
+T10524,Traffic control and management,22,Engineering,2207,Control and Systems Engineering,5,0,5
+T10526,HIV/AIDS drug development and treatment,27,Medicine,2725,Infectious Diseases,15,2,2
+T10531,Advanced Vision and Imaging,17,Computer Science,1707,Computer Vision and Pattern Recognition,9,1,0
+T10533,Teaching and Learning Programming,17,Computer Science,1706,Computer Science Applications,11,5,4
+T10540,Advanced Fluorescence Microscopy Techniques,13,"Biochemistry, Genetics and Molecular Biology",1304,Biophysics,25,12,6
+T10542,Vestibular and auditory disorders,28,Neuroscience,2808,Neurology,16,3,1
+T10557,Social Media and Politics,33,Social Sciences,3315,Communication,31,18,7
+T10570,Drug Transport and Resistance Mechanisms,27,Medicine,2730,Oncology,13,3,1
+T10574,Crime Patterns and Interventions,33,Social Sciences,3312,Sociology and Political Science,7,4,3
+T10580,Immunotherapy and Immune Responses,24,Immunology and Microbiology,2403,Immunology,5,1,0
+T10581,Neural dynamics and brain function,28,Neuroscience,2805,Cognitive Neuroscience,2052,320,337
+T10583,Cancer-related Molecular Pathways,27,Medicine,2730,Oncology,9,2,1
+T10588,Mathematical Dynamics and Fractals,26,Mathematics,2610,Mathematical Physics,6,1,3
+T10591,Theoretical and Computational Physics,31,Physics and Astronomy,3104,Condensed Matter Physics,11,2,4
+T10593,Bacterial biofilms and quorum sensing,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,48,11,13
+T10594,Genetic and phenotypic traits in livestock,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,6,4,1
+T10602,Glycosylation and Glycoproteins Research,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,10,2,2
+T10604,RNA Research and Splicing,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,77,22,11
+T10608,Neurogenesis and neuroplasticity mechanisms,28,Neuroscience,2806,Developmental Neuroscience,20,3,4
+T10613,Virus-based gene therapy research,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,12,1,3
+T10614,Transcranial Magnetic Stimulation Studies,28,Neuroscience,2808,Neurology,15,5,4
+T10617,Cellular transport and secretion,13,"Biochemistry, Genetics and Molecular Biology",1307,Cell Biology,33,6,7
+T10620,Protease and Inhibitor Mechanisms,13,"Biochemistry, Genetics and Molecular Biology",1306,Cancer Research,6,1,1
+T10621,Gene Regulatory Network Analysis,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,686,139,115
+T10627,Advanced Image and Video Retrieval Techniques,17,Computer Science,1707,Computer Vision and Pattern Recognition,9,0,1
+T10631,"Cancer, Hypoxia, and Metabolism",13,"Biochemistry, Genetics and Molecular Biology",1306,Cancer Research,15,3,5
+T10637,Advanced Clustering Algorithms Research,17,Computer Science,1702,Artificial Intelligence,29,4,7
+T10646,Experimental Behavioral Economics Studies,20,"Economics, Econometrics and Finance",2002,Economics and Econometrics,10,3,4
+T10656,Child and Animal Learning Development,32,Psychology,3204,Developmental and Educational Psychology,7,2,1
+T10659,Marine animal studies overview,23,Environmental Science,2303,Ecology,7,5,2
+T10664,Sentiment Analysis and Opinion Mining,17,Computer Science,1702,Artificial Intelligence,23,15,3
+T10665,Cystic Fibrosis Research Advances,27,Medicine,2740,Pulmonary and Respiratory Medicine,7,0,5
+T10667,Emotion and Mood Recognition,17,Computer Science,1702,Artificial Intelligence,6,4,0
+T10676,"Genetics, Aging, and Longevity in Model Organisms",13,"Biochemistry, Genetics and Molecular Biology",1302,Aging,17,6,3
+T10683,Mass Spectrometry Techniques and Applications,16,Chemistry,1607,Spectroscopy,6,2,1
+T10691,Retinal Development and Disorders,27,Medicine,2731,Ophthalmology,8,3,0
+T10695,Parasites and Host Interactions,24,Immunology and Microbiology,2405,Parasitology,7,1,1
+T10698,Transportation Planning and Optimization,33,Social Sciences,3313,Transportation,7,1,3
+T10699,Primate Behavior and Ecology,11,Agricultural and Biological Sciences,1105,"Ecology, Evolution, Behavior and Systematics",7,1,1
+T10702,Insect and Arachnid Ecology and Behavior,11,Agricultural and Biological Sciences,1109,Insect Science,18,7,5
+T10706,Traumatic Brain Injury and Neurovascular Disturbances,27,Medicine,2728,Clinical Neurology,6,1,2
+T10711,Target Tracking and Data Fusion in Sensor Networks,17,Computer Science,1702,Artificial Intelligence,6,1,0
+T10720,Complexity and Algorithms in Graphs,17,Computer Science,1703,Computational Theory and Mathematics,8,1,2
+T10724,Ion Transport and Channel Regulation,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,11,0,4
+T10725,RNA Interference and Gene Delivery,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,7,1,0
+T10726,Career Development and Diversity,32,Psychology,3202,Applied Psychology,9,5,2
+T10745,Heart Rate Variability and Autonomic Control,27,Medicine,2705,Cardiology and Cardiovascular Medicine,6,2,0
+T10746,Platelet Disorders and Treatments,27,Medicine,2720,Hematology,9,2,4
+T10751,Forensic and Genetic Research,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,16,5,1
+T10755,HER2/EGFR in Cancer Research,27,Medicine,2730,Oncology,6,0,1
+T10764,Privacy-Preserving Technologies in Data,17,Computer Science,1702,Artificial Intelligence,7,3,0
+T10778,Philosophy of Biology and Scientific Explanation,12,Arts and Humanities,1207,History and Philosophy of Science,9,0,2
+T10784,Muscle activation and electromyography studies,22,Engineering,2204,Biomedical Engineering,38,7,13
+T10788,Neuroscience and Music Perception,28,Neuroscience,2805,Cognitive Neuroscience,97,25,18
+T10792,Matrix Theory and Algorithms,17,Computer Science,1703,Computational Theory and Mathematics,13,0,3
+T10799,Data Visualization and Analytics,17,Computer Science,1704,Computer Graphics and Computer-Aided Design,10,5,2
+T10812,Human Pose and Action Recognition,17,Computer Science,1707,Computer Vision and Pattern Recognition,5,3,1
+T10821,Cardiovascular Function and Risk Factors,27,Medicine,2705,Cardiology and Cardiovascular Medicine,8,3,0
+T10831,Cell Adhesion Molecules Research,27,Medicine,2723,Immunology and Allergy,16,1,3
+T10833,Vaccine Coverage and Hesitancy,33,Social Sciences,3306,Health,8,3,1
+T10836,Metabolomics and Mass Spectrometry Studies,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,21,8,7
+T10839,Pancreatic function and diabetes,27,Medicine,2712,"Endocrinology, Diabetes and Metabolism",16,5,1
+T10853,"Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",32,Psychology,3205,Experimental and Cognitive Psychology,5,3,1
+T10857,Advanced Electron Microscopy Techniques and Applications,13,"Biochemistry, Genetics and Molecular Biology",1315,Structural Biology,7,2,1
+T10860,Speech and Audio Processing,17,Computer Science,1711,Signal Processing,10,3,1
+T10862,AI in cancer detection,17,Computer Science,1702,Artificial Intelligence,6,5,1
+T10874,Electromagnetic Fields and Biological Effects,13,"Biochemistry, Genetics and Molecular Biology",1304,Biophysics,5,4,1
+T10878,CRISPR and Genetic Engineering,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,18,8,6
+T10879,Robotic Locomotion and Control,22,Engineering,2207,Control and Systems Engineering,38,5,7
+T10881,Blood Coagulation and Thrombosis Mechanisms,27,Medicine,2720,Hematology,6,1,2
+T10882,Cardiomyopathy and Myosin Studies,27,Medicine,2705,Cardiology and Cardiovascular Medicine,23,2,4
+T10883,Ethics and Social Impacts of AI,17,Computer Science,1702,Artificial Intelligence,5,4,1
+T10885,Gene expression and cancer classification,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,112,36,23
+T10887,Bioinformatics and Genomic Networks,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,437,91,72
+T10890,Trypanosoma species research and implications,27,Medicine,2713,Epidemiology,12,2,1
+T10897,Antibiotic Use and Resistance,27,Medicine,2725,Infectious Diseases,12,3,2
+T10906,AI-based Problem Solving and Planning,17,Computer Science,1702,Artificial Intelligence,5,2,1
+T10914,Tactile and Sensory Interactions,28,Neuroscience,2805,Cognitive Neuroscience,23,9,4
+T10915,Trace Elements in Health,29,Nursing,2916,Nutrition and Dietetics,6,2,2
+T10918,Memory Processes and Influences,28,Neuroscience,2805,Cognitive Neuroscience,15,7,1
+T10919,Deep Brain Stimulation and Movement Disorders,27,Medicine,2728,Clinical Neurology,41,8,8
+T10923,Force Microscopy Techniques and Applications,31,Physics and Astronomy,3107,"Atomic and Molecular Physics, and Optics",11,4,2
+T10929,Wnt/β-catenin signaling in development and cancer,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,7,1,1
+T10932,Microbial Metabolic Engineering and Bioproduction,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,246,63,59
+T10934,Heat shock proteins research,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,37,4,2
+T10943,Escherichia coli research studies,24,Immunology and Microbiology,2404,Microbiology,5,0,1
+T10949,Genetic Neurodegenerative Diseases,28,Neuroscience,2804,Cellular and Molecular Neuroscience,8,1,0
+T10952,PI3K/AKT/mTOR signaling in cancer,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,10,2,2
+T10963,Advanced Optimization Algorithms Research,26,Mathematics,2612,Numerical Analysis,11,0,1
+T10971,Olfactory and Sensory Function Studies,28,Neuroscience,2809,Sensory Systems,24,6,6
+T10977,Optical Imaging and Spectroscopy Techniques,27,Medicine,2741,"Radiology, Nuclear Medicine and Imaging",8,4,1
+T10982,Motor Control and Adaptation,28,Neuroscience,2805,Cognitive Neuroscience,195,40,27
+T10985,Sleep and Wakefulness Research,28,Neuroscience,2805,Cognitive Neuroscience,23,4,5
+T10994,"Terrorism, Counterterrorism, and Political Violence",33,Social Sciences,3312,Sociology and Political Science,7,4,3
+T11000,Infection Control in Healthcare,27,Medicine,2725,Infectious Diseases,14,4,5
+T11014,Agglomeration and Urban Systems,20,"Economics, Econometrics and Finance",2002,Economics and Econometrics,6,5,1
+T11016,Monoclonal and Polyclonal Antibodies Research,24,Immunology and Microbiology,2403,Immunology,24,13,5
+T11018,Lower Extremity Biomechanics and Pathologies,22,Engineering,2204,Biomedical Engineering,5,4,1
+T11020,Immune Cell Function and Interaction,24,Immunology and Microbiology,2403,Immunology,5,3,0
+T11031,Game Theory and Applications,18,Decision Sciences,1803,Management Science and Operations Research,7,2,2
+T11036,Antibiotics Pharmacokinetics and Efficacy,27,Medicine,2736,Pharmacology (medical),8,2,1
+T11041,Ubiquitin and proteasome pathways,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,14,1,2
+T11048,Bacteriophages and microbial interactions,24,Immunology and Microbiology,2406,Virology,19,10,4
+T11056,Physiological and biochemical adaptations,23,Environmental Science,2303,Ecology,9,1,3
+T11077,Genetic and Clinical Aspects of Sex Determination and Chromosomal Abnormalities,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,5,0,0
+T11094,Face Recognition and Perception,28,Neuroscience,2805,Cognitive Neuroscience,19,3,7
+T11103,Antimicrobial Peptides and Activities,24,Immunology and Microbiology,2404,Microbiology,6,0,1
+T11118,Evolutionary Psychology and Human Behavior,32,Psychology,3205,Experimental and Cognitive Psychology,7,2,2
+T11121,Public Relations and Crisis Communication,33,Social Sciences,3315,Communication,6,4,1
+T11122,Online Learning and Analytics,17,Computer Science,1706,Computer Science Applications,8,4,3
+T11147,Misinformation and Its Impacts,33,Social Sciences,3312,Sociology and Political Science,32,25,6
+T11152,Stochastic processes and statistical mechanics,26,Mathematics,2610,Mathematical Physics,9,3,3
+T11162,Enzyme Structure and Function,13,"Biochemistry, Genetics and Molecular Biology",1315,Structural Biology,27,4,7
+T11170,Biomimetic flight and propulsion mechanisms,22,Engineering,2202,Aerospace Engineering,17,4,6
+T11178,Receptor Mechanisms and Signaling,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,55,11,12
+T11187,Nonlinear Dynamics and Pattern Formation,31,Physics and Astronomy,3109,Statistical and Nonlinear Physics,58,8,7
+T11193,Adenosine and Purinergic Signaling,13,"Biochemistry, Genetics and Molecular Biology",1314,Physiology,5,3,2
+T11195,Simulation Techniques and Applications,18,Decision Sciences,1803,Management Science and Operations Research,7,1,4
+T11204,Ion Channels and Receptors,28,Neuroscience,2809,Sensory Systems,11,1,5
+T11206,Model Reduction and Neural Networks,31,Physics and Astronomy,3109,Statistical and Nonlinear Physics,13,5,3
+T11210,Mathematical Analysis and Transform Methods,26,Mathematics,2604,Applied Mathematics,5,0,1
+T11213,Genomic variations and chromosomal abnormalities,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,37,12,3
+T11217,Cardiac Arrhythmias and Treatments,27,Medicine,2705,Cardiology and Cardiovascular Medicine,7,2,5
+T11228,Bat Biology and Ecology Studies,11,Agricultural and Biological Sciences,1105,"Ecology, Evolution, Behavior and Systematics",16,5,4
+T11236,Control Systems and Identification,22,Engineering,2207,Control and Systems Engineering,46,11,7
+T11243,Respiratory viral infections research,27,Medicine,2713,Epidemiology,5,3,1
+T11252,Evolutionary Game Theory and Cooperation,33,Social Sciences,3312,Sociology and Political Science,92,29,21
+T11268,Light effects on plants,11,Agricultural and Biological Sciences,1110,Plant Science,6,1,1
+T11269,Algorithms and Data Compression,26,Mathematics,2614,Theoretical Computer Science,8,4,1
+T11270,Complex Systems and Time Series Analysis,20,"Economics, Econometrics and Finance",2002,Economics and Econometrics,33,13,11
+T11273,Advanced Graph Neural Networks,17,Computer Science,1702,Artificial Intelligence,16,13,2
+T11287,Cancer Genomics and Diagnostics,13,"Biochemistry, Genetics and Molecular Biology",1306,Cancer Research,107,34,32
+T11288,Clostridium difficile and Clostridium perfringens research,27,Medicine,2725,Infectious Diseases,5,2,1
+T11289,Single-cell and spatial transcriptomics,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,110,68,20
+T11299,Problem and Project Based Learning,33,Social Sciences,3304,Education,5,1,4
+T11303,Bayesian Modeling and Causal Inference,17,Computer Science,1702,Artificial Intelligence,46,11,4
+T11304,Advanced Neuroimaging Techniques and Applications,27,Medicine,2741,"Radiology, Nuclear Medicine and Imaging",17,2,6
+T11307,Domain Adaptation and Few-Shot Learning,17,Computer Science,1702,Artificial Intelligence,19,10,5
+T11308,Sphingolipid Metabolism and Signaling,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,6,1,1
+T11309,Music and Audio Processing,17,Computer Science,1711,Signal Processing,8,3,3
+T11326,Stock Market Forecasting Methods,18,Decision Sciences,1803,Management Science and Operations Research,5,1,4
+T11335,Prion Diseases and Protein Misfolding,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,14,4,1
+T11339,"Metabolism, Diabetes, and Cancer",13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,5,1,0
+T11345,Cognitive and developmental aspects of mathematical skills,32,Psychology,3204,Developmental and Educational Psychology,5,1,3
+T11347,Neural Networks Stability and Synchronization,22,Engineering,2207,Control and Systems Engineering,23,1,1
+T11354,Evolution and Paleontology Studies,19,Earth and Planetary Sciences,1911,Paleontology,7,1,1
+T11359,Effects of Radiation Exposure,27,Medicine,2741,"Radiology, Nuclear Medicine and Imaging",5,1,0
+T11366,Elasticity and Material Modeling,22,Engineering,2204,Biomedical Engineering,11,4,2
+T11396,Artificial Intelligence in Healthcare,36,Health Professions,3605,Health Information Management,5,3,1
+T11416,Numerical Solvers for Ordinary Differential Equations,26,Mathematics,2612,Numerical Analysis,13,1,0
+T11431,Action Observation and Synchronization,32,Psychology,3207,Social Psychology,11,3,5
+T11445,Origins and Evolution of Life,31,Physics and Astronomy,3103,Astronomy and Astrophysics,22,8,2
+T11447,Blind Source Separation Techniques,17,Computer Science,1711,Signal Processing,46,1,7
+T11456,Neuroscience of respiration and sleep,28,Neuroscience,2807,Endocrine and Autonomic Systems,17,2,5
+T11465,Drug-Induced Hepatotoxicity and Protection,30,"Pharmacology, Toxicology and Pharmaceutics",3004,Pharmacology,10,3,1
+T11468,Genetic Mapping and Diversity in Plants and Animals,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,12,4,2
+T11476,Graph theory and applications,26,Mathematics,2607,Discrete Mathematics and Combinatorics,18,3,9
+T11480,Connexins and lens biology,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,16,4,2
+T11486,Micro and Nano Robotics,31,Physics and Astronomy,3104,Condensed Matter Physics,24,4,4
+T11500,Evacuation and Crowd Dynamics,33,Social Sciences,3311,Safety Research,17,5,3
+T11501,TGF-β signaling in diseases,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,5,1,1
+T11503,Cytokine Signaling Pathways and Interactions,24,Immunology and Microbiology,2403,Immunology,8,2,0
+T11512,Anomaly Detection Techniques and Applications,17,Computer Science,1702,Artificial Intelligence,5,1,0
+T11513,stochastic dynamics and bifurcation,31,Physics and Astronomy,3109,Statistical and Nonlinear Physics,161,18,18
+T11520,Advanced Thermodynamics and Statistical Mechanics,31,Physics and Astronomy,3109,Statistical and Nonlinear Physics,8,3,0
+T11550,Text and Document Classification Technologies,17,Computer Science,1702,Artificial Intelligence,5,1,2
+T11560,Animal Disease Management and Epidemiology,11,Agricultural and Biological Sciences,1103,Animal Science and Zoology,24,5,8
+T11578,Plant Pathogenic Bacteria Studies,11,Agricultural and Biological Sciences,1110,Plant Science,6,1,2
+T11581,Viral Infections and Outbreaks Research,27,Medicine,2725,Infectious Diseases,11,5,3
+T11582,Nanopore and Nanochannel Transport Studies,22,Engineering,2204,Biomedical Engineering,7,1,2
+T11591,NF-κB Signaling Pathways,13,"Biochemistry, Genetics and Molecular Biology",1306,Cancer Research,7,2,1
+T11601,Neuroscience and Neural Engineering,28,Neuroscience,2804,Cellular and Molecular Neuroscience,50,10,12
+T11605,Visual Attention and Saliency Detection,17,Computer Science,1707,Computer Vision and Pattern Recognition,19,9,2
+T11612,Stochastic Gradient Optimization Techniques,17,Computer Science,1702,Artificial Intelligence,43,8,13
+T11618,Cholesterol and Lipid Metabolism,13,"Biochemistry, Genetics and Molecular Biology",1303,Biochemistry,6,0,0
+T11642,Genomics and Rare Diseases,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,43,15,7
+T11645,"Urban, Neighborhood, and Segregation Studies",33,Social Sciences,3312,Sociology and Political Science,7,5,1
+T11652,Imbalanced Data Classification Techniques,17,Computer Science,1702,Artificial Intelligence,8,2,2
+T11663,Viral Infectious Diseases and Gene Expression in Insects,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,5,2,1
+T11665,Animal Vocal Communication and Behavior,11,Agricultural and Biological Sciences,1105,"Ecology, Evolution, Behavior and Systematics",28,10,4
+T11666,Color Science and Applications,31,Physics and Astronomy,3107,"Atomic and Molecular Physics, and Optics",6,1,1
+T11667,Advanced Chemical Sensor Technologies,22,Engineering,2204,Biomedical Engineering,8,0,1
+T11674,Sports Analytics and Performance,20,"Economics, Econometrics and Finance",2002,Economics and Econometrics,7,3,1
+T11675,Open Source Software Innovations,17,Computer Science,1706,Computer Science Applications,5,2,2
+T11685,Zebrafish Biomedical Research Applications,13,"Biochemistry, Genetics and Molecular Biology",1307,Cell Biology,10,5,4
+T11689,Adversarial Robustness in Machine Learning,17,Computer Science,1702,Artificial Intelligence,5,2,3
+T11704,Mobile Crowdsensing and Crowdsourcing,17,Computer Science,1706,Computer Science Applications,6,1,1
+T11710,Biomedical Text Mining and Ontologies,27,Medicine,2718,Health Informatics,53,9,8
+T11721,Blood properties and coagulation,27,Medicine,2720,Hematology,26,10,10
+T11750,Phytoplasmas and Hemiptera pathogens,11,Agricultural and Biological Sciences,1110,Plant Science,6,1,1
+T11754,SARS-CoV-2 detection and testing,27,Medicine,2725,Infectious Diseases,5,5,0
+T11764,Evolution and Genetic Dynamics,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,299,68,59
+T11765,Circular RNAs in diseases,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,5,4,1
+T11791,Microbial Community Ecology and Physiology,23,Environmental Science,2303,Ecology,33,14,8
+T11798,Optimal Experimental Design Methods,18,Decision Sciences,1803,Management Science and Operations Research,16,6,1
+T11809,Advanced NMR Techniques and Applications,16,Chemistry,1607,Spectroscopy,7,3,0
+T11818,Nicotinic Acetylcholine Receptors Study,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,11,0,1
+T11819,Data-Driven Disease Surveillance,27,Medicine,2713,Epidemiology,59,24,19
+T11829,Mathematical Biology Tumor Growth,26,Mathematics,2611,Modeling and Simulation,175,58,40
+T11830,Point processes and geometric inequalities,26,Mathematics,2604,Applied Mathematics,14,1,1
+T11832,Doctoral Education Challenges and Solutions,33,Social Sciences,3304,Education,6,2,0
+T11841,Nuclear Structure and Function,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,11,1,2
+T11844,Lipid metabolism and biosynthesis,13,"Biochemistry, Genetics and Molecular Biology",1303,Biochemistry,5,1,1
+T11871,Advanced Statistical Methods and Models,26,Mathematics,2613,Statistics and Probability,5,2,1
+T11883,Embodied and Extended Cognition,28,Neuroscience,2805,Cognitive Neuroscience,43,17,10
+T11884,Redox biology and oxidative stress,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,11,2,1
+T11901,Bayesian Methods and Mixture Models,17,Computer Science,1702,Artificial Intelligence,41,3,5
+T11904,Spatial Cognition and Navigation,32,Psychology,3205,Experimental and Cognitive Psychology,20,7,4
+T11937,Research Data Management Practices,17,Computer Science,1710,Information Systems,26,9,8
+T11943,Pharmacovigilance and Adverse Drug Reactions,30,"Pharmacology, Toxicology and Pharmaceutics",3005,Toxicology,5,2,1
+T11975,Evolutionary Algorithms and Applications,17,Computer Science,1702,Artificial Intelligence,13,0,1
+T11980,Human Mobility and Location-Based Analysis,33,Social Sciences,3313,Transportation,94,31,39
+T11986,Scientific Computing and Data Management,18,Decision Sciences,1802,Information Systems and Management,65,20,17
+T12009,Hedgehog Signaling Pathway Studies,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,7,2,0
+T12014,"Fish biology, ecology, and behavior",23,Environmental Science,2309,Nature and Landscape Conservation,9,1,1
+T12026,Explainable Artificial Intelligence (XAI),17,Computer Science,1702,Artificial Intelligence,10,5,4
+T12029,DNA and Biological Computing,26,Mathematics,2614,Theoretical Computer Science,13,1,2
+T12032,Multisensory perception and integration,32,Psychology,3205,Experimental and Cognitive Psychology,35,8,4
+T12056,Markov Chains and Monte Carlo Methods,26,Mathematics,2613,Statistics and Probability,25,6,5
+T12061,Axon Guidance and Neuronal Signaling,28,Neuroscience,2804,Cellular and Molecular Neuroscience,18,2,4
+T12072,Machine Learning and Algorithms,17,Computer Science,1702,Artificial Intelligence,67,9,6
+T12090,Language and cultural evolution,33,Social Sciences,3316,Cultural Studies,9,3,3
+T12093,Greenhouse Technology and Climate Control,11,Agricultural and Biological Sciences,1110,Plant Science,7,0,3
+T12094,Hemoglobin structure and function,13,"Biochemistry, Genetics and Molecular Biology",1303,Biochemistry,7,1,1
+T12101,Advanced Bandit Algorithms Research,18,Decision Sciences,1803,Management Science and Operations Research,12,7,0
+T12205,Time Series Analysis and Forecasting,17,Computer Science,1711,Signal Processing,11,3,3
+T12236,Photoreceptor and optogenetics research,28,Neuroscience,2804,Cellular and Molecular Neuroscience,13,4,2
+T12254,Machine Learning in Bioinformatics,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,63,19,11
+T12261,Statistical Mechanics and Entropy,31,Physics and Astronomy,3109,Statistical and Nonlinear Physics,8,1,0
+T12262,Hate Speech and Cyberbullying Detection,17,Computer Science,1702,Artificial Intelligence,9,7,1
+T12286,Erythrocyte Function and Pathophysiology,27,Medicine,2737,Physiology (medical),9,5,0
+T12292,Graph Theory and Algorithms,17,Computer Science,1703,Computational Theory and Mathematics,9,4,3
+T12303,Tensor decomposition and applications,26,Mathematics,2605,Computational Mathematics,17,3,4
+T12321,Insect Pheromone Research and Control,11,Agricultural and Biological Sciences,1109,Insect Science,9,1,4
+T12325,Urban Design and Spatial Analysis,33,Social Sciences,3322,Urban Studies,10,7,3
+T12377,Digital Humanities and Scholarship,12,Arts and Humanities,1208,Literature and Literary Theory,5,1,3
+T12380,Authorship Attribution and Profiling,17,Computer Science,1702,Artificial Intelligence,5,3,2
+T12396,Advanced Differential Equations and Dynamical Systems,26,Mathematics,2608,Geometry and Topology,5,0,0
+T12478,Wikis in Education and Collaboration,33,Social Sciences,3315,Communication,6,1,0
+T12488,Mental Health via Writing,32,Psychology,3207,Social Psychology,7,5,2
+T12535,Machine Learning and Data Classification,17,Computer Science,1702,Artificial Intelligence,40,8,4
+T12536,Topological and Geometric Data Analysis,17,Computer Science,1703,Computational Theory and Mathematics,22,12,8
+T12576,vaccines and immunoinformatics approaches,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,56,20,8
+T12592,Opinion Dynamics and Social Influence,31,Physics and Astronomy,3109,Statistical and Nonlinear Physics,26,15,5
+T12610,RNA regulation and disease,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,5,2,1
+T12611,Neural Networks and Reservoir Computing,17,Computer Science,1702,Artificial Intelligence,25,2,5
+T12648,Academic Writing and Publishing,33,Social Sciences,3309,Library and Information Sciences,5,3,0
+T12676,Machine Learning and ELM,17,Computer Science,1702,Artificial Intelligence,26,1,3
+T12694,"Categorization, perception, and language",32,Psychology,3205,Experimental and Cognitive Psychology,11,4,1
+T12766,Interdisciplinary Research and Collaboration,12,Arts and Humanities,1207,History and Philosophy of Science,11,2,1
+T12770,Amino Acid Enzymes and Metabolism,13,"Biochemistry, Genetics and Molecular Biology",1303,Biochemistry,5,0,0
+T12784,Modular Robots and Swarm Intelligence,22,Engineering,2210,Mechanical Engineering,7,1,1
+T12814,Gaussian Processes and Bayesian Inference,17,Computer Science,1702,Artificial Intelligence,41,13,7
+T12859,Cell Image Analysis Techniques,13,"Biochemistry, Genetics and Molecular Biology",1304,Biophysics,117,53,25
+T12874,Digital Imaging for Blood Diseases,17,Computer Science,1707,Computer Vision and Pattern Recognition,5,3,2
+T12946,Fractal and DNA sequence analysis,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,11,2,1
+T13062,Cognitive Computing and Networks,17,Computer Science,1702,Artificial Intelligence,5,3,2
+T13098,Conferences and Exhibitions Management,14,"Business, Management and Accounting",1409,"Tourism, Leisure and Hospitality Management",6,1,0
+T13141,Statistical Methods and Applications,26,Mathematics,2613,Statistics and Probability,27,3,7
+T13187,Diffusion and Search Dynamics,13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,23,4,6
+T13274,Expert finding and Q&A systems,17,Computer Science,1710,Information Systems,5,3,1
+T13283,Mental Health Research Topics,32,Psychology,3205,Experimental and Cognitive Psychology,5,1,2
+T13373,Data Mining and Machine Learning Applications,17,Computer Science,1710,Information Systems,6,2,1
+T13377,Ecosystem dynamics and resilience,23,Environmental Science,2306,Global and Planetary Change,25,15,3
+T13500,Probability and Statistical Research,26,Mathematics,2613,Statistics and Probability,9,1,0
+T13607,Academic Publishing and Open Access,33,Social Sciences,3309,Library and Information Sciences,20,6,3
+T13664,Genome Rearrangement Algorithms,13,"Biochemistry, Genetics and Molecular Biology",1311,Genetics,11,0,0
+T13702,Machine Learning in Healthcare,17,Computer Science,1702,Artificial Intelligence,5,3,2
+T13910,Computational and Text Analysis Methods,33,Social Sciences,3300,General Social Sciences,21,16,5
+T13937,"Genetics, Bioinformatics, and Biomedical Research",13,"Biochemistry, Genetics and Molecular Biology",1312,Molecular Biology,116,21,21
+T14185,"Research, Science, and Academia",14,"Business, Management and Accounting",1405,Management of Technology and Innovation,5,1,0
+T14299,Complex Systems and Dynamics,31,Physics and Astronomy,3109,Statistical and Nonlinear Physics,15,3,8
+T14365,Leaf Properties and Growth Measurement,11,Agricultural and Biological Sciences,1110,Plant Science,6,0,1

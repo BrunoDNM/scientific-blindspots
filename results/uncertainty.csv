@@ -1,0 +1,13 @@
+model,reference,quantity,metric,low,high,draws
+tsdn,semantic_cosine,model,average_precision,0.019167120155818212,0.10070883858789809,500
+tsdn,semantic_cosine,model,precision_at_50,0.0,0.28,500
+tsdn,semantic_cosine,reference,average_precision,0.010541320565643062,0.045669031214399275,500
+tsdn,semantic_cosine,reference,precision_at_50,0.0,0.12,500
+tsdn,semantic_cosine,difference,average_precision,0.0023785654401721774,0.06339216681077137,500
+tsdn,semantic_cosine,difference,precision_at_50,-0.019999999999999997,0.23049999999999954,500
+tsdn,tsdn_no_bridge,model,average_precision,0.019167120155818212,0.10070883858789809,500
+tsdn,tsdn_no_bridge,model,precision_at_50,0.0,0.28,500
+tsdn,tsdn_no_bridge,reference,average_precision,0.018858372177258054,0.09692040317483434,500
+tsdn,tsdn_no_bridge,reference,precision_at_50,0.0,0.3,500
+tsdn,tsdn_no_bridge,difference,average_precision,-0.019980323458635835,0.023480332058223616,500
+tsdn,tsdn_no_bridge,difference,precision_at_50,-0.13999999999999999,0.14,500

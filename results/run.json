@@ -1,0 +1,494 @@
+{
+  "benchmark": "retrospective_publication_date",
+  "data_manifest_sha256": "2cd371beb9a63616bf6a789b2bd80afa28058b79eee5c8f1428e436a37c5e69d",
+  "data_files": {
+    "works.parquet": "43ebe0d3b322eed1b61b59e3670e06cbacf92e3f4cbdc44a3e6003d1fd60dcaa",
+    "assignments.parquet": "f3358c90d8954ab2b3fcf175c18f0a692cb119d783d67f8c7d62e71f114beedc"
+  },
+  "panel": [
+    {
+      "id": "S86033158",
+      "title": "PLOS Computational Biology"
+    },
+    {
+      "id": "S207023548",
+      "title": "Neural Computation"
+    },
+    {
+      "id": "S27455496",
+      "title": "Journal of Computational Neuroscience"
+    },
+    {
+      "id": "S2504380752",
+      "title": "EPJ Data Science"
+    },
+    {
+      "id": "S2531583244",
+      "title": "Journal of Complex Networks"
+    },
+    {
+      "id": "S4210196583",
+      "title": "Journal of Computational Social Science"
+    }
+  ],
+  "extraction_utc": [
+    "2026-11-14T17:49:07.379880+00:00",
+    "2026-11-14T17:52:49.993617+00:00"
+  ],
+  "configuration": {
+    "data": {
+      "start_year": 2005,
+      "end_year": 2025,
+      "page_size": 100,
+      "max_requests": 220,
+      "pause_seconds": 0.27,
+      "work_type": "article",
+      "sources": [
+        {
+          "id": "S86033158",
+          "title": "PLOS Computational Biology"
+        },
+        {
+          "id": "S207023548",
+          "title": "Neural Computation"
+        },
+        {
+          "id": "S27455496",
+          "title": "Journal of Computational Neuroscience"
+        },
+        {
+          "id": "S2504380752",
+          "title": "EPJ Data Science"
+        },
+        {
+          "id": "S2531583244",
+          "title": "Journal of Complex Networks"
+        },
+        {
+          "id": "S4210196583",
+          "title": "Journal of Computational Social Science"
+        }
+      ]
+    },
+    "experiment": {
+      "seeds": [
+        31,
+        59,
+        83
+      ],
+      "window": 3,
+      "topic_minimum_works": 5,
+      "topic_minimum_score": 0.1,
+      "sensitivity_scores": [
+        0.05,
+        0.2
+      ],
+      "sensitivity_exclude_source": "S86033158",
+      "panel_transfer": [
+        [
+          "S86033158",
+          "S207023548",
+          "S27455496"
+        ],
+        [
+          "S2504380752",
+          "S2531583244",
+          "S4210196583"
+        ]
+      ],
+      "train_first_cutoff": 2010,
+      "negative_ratio": 15,
+      "controlled_negative_ratio": 10,
+      "budgets": [
+        25,
+        50,
+        100
+      ],
+      "primary_budget": 50,
+      "bootstrap_draws": 500,
+      "epochs": 28,
+      "primary_horizon": 3,
+      "rolling_cutoffs": [
+        2018,
+        2019,
+        2020
+      ]
+    },
+    "protocol": {
+      "1": {
+        "validation": 2019,
+        "test": 2022
+      },
+      "3": {
+        "validation": 2019,
+        "test": 2022
+      },
+      "5": {
+        "validation": 2015,
+        "test": 2020
+      }
+    }
+  },
+  "primary_cutoff": 2022,
+  "primary_horizon": 3,
+  "primary_budget": 50,
+  "reference": "semantic_cosine",
+  "methods": [
+    "adamic_adar",
+    "common_neighbors",
+    "gradient_boosting",
+    "graph_only",
+    "graph_semantic",
+    "graph_temporal",
+    "logistic",
+    "node2vec",
+    "preferential_attachment",
+    "random",
+    "random_forest",
+    "resource_allocation",
+    "semantic_cosine",
+    "semantic_only",
+    "semantic_temporal",
+    "temporal_only",
+    "tsdn",
+    "tsdn_no_bridge"
+  ],
+  "baselines": [
+    "adamic_adar",
+    "common_neighbors",
+    "gradient_boosting",
+    "logistic",
+    "node2vec",
+    "preferential_attachment",
+    "random",
+    "random_forest",
+    "resource_allocation",
+    "semantic_cosine"
+  ],
+  "audits": [
+    {
+      "experiment": "validation",
+      "scenario": "journal_panel",
+      "cutoff": 2019,
+      "horizon": 1,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "latest_training_label_year": 2019,
+      "latest_feature_publication_year": 2019,
+      "latest_feature_assignment_year": 2019,
+      "eligible_topics": 304,
+      "historical_edges": 1172,
+      "all_first_events": 157,
+      "eligible_first_events": 72,
+      "coverage": 0.4585987261146497
+    },
+    {
+      "experiment": "test",
+      "scenario": "journal_panel",
+      "cutoff": 2022,
+      "horizon": 1,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "latest_training_label_year": 2022,
+      "latest_feature_publication_year": 2022,
+      "latest_feature_assignment_year": 2022,
+      "eligible_topics": 386,
+      "historical_edges": 1576,
+      "all_first_events": 133,
+      "eligible_first_events": 63,
+      "coverage": 0.47368421052631576
+    },
+    {
+      "experiment": "validation",
+      "scenario": "journal_panel",
+      "cutoff": 2019,
+      "horizon": 3,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "latest_training_label_year": 2019,
+      "latest_feature_publication_year": 2019,
+      "latest_feature_assignment_year": 2019,
+      "eligible_topics": 304,
+      "historical_edges": 1172,
+      "all_first_events": 535,
+      "eligible_first_events": 201,
+      "coverage": 0.37570093457943926
+    },
+    {
+      "experiment": "test",
+      "scenario": "journal_panel",
+      "cutoff": 2022,
+      "horizon": 3,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "latest_training_label_year": 2022,
+      "latest_feature_publication_year": 2022,
+      "latest_feature_assignment_year": 2022,
+      "eligible_topics": 386,
+      "historical_edges": 1576,
+      "all_first_events": 528,
+      "eligible_first_events": 215,
+      "coverage": 0.4071969696969697
+    },
+    {
+      "experiment": "validation",
+      "scenario": "journal_panel",
+      "cutoff": 2015,
+      "horizon": 5,
+      "training_origins": [
+        2010
+      ],
+      "latest_training_label_year": 2015,
+      "latest_feature_publication_year": 2015,
+      "latest_feature_assignment_year": 2015,
+      "eligible_topics": 215,
+      "historical_edges": 744,
+      "all_first_events": 712,
+      "eligible_first_events": 229,
+      "coverage": 0.32162921348314605
+    },
+    {
+      "experiment": "test",
+      "scenario": "journal_panel",
+      "cutoff": 2020,
+      "horizon": 5,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "latest_training_label_year": 2020,
+      "latest_feature_publication_year": 2020,
+      "latest_feature_assignment_year": 2020,
+      "eligible_topics": 328,
+      "historical_edges": 1302,
+      "all_first_events": 906,
+      "eligible_first_events": 303,
+      "coverage": 0.3344370860927152
+    },
+    {
+      "experiment": "rolling",
+      "scenario": "journal_panel",
+      "cutoff": 2018,
+      "horizon": 3,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "latest_training_label_year": 2018,
+      "latest_feature_publication_year": 2018,
+      "latest_feature_assignment_year": 2018,
+      "eligible_topics": 277,
+      "historical_edges": 1053,
+      "all_first_events": 491,
+      "eligible_first_events": 189,
+      "coverage": 0.384928716904277
+    },
+    {
+      "experiment": "rolling",
+      "scenario": "journal_panel",
+      "cutoff": 2019,
+      "horizon": 3,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "latest_training_label_year": 2019,
+      "latest_feature_publication_year": 2019,
+      "latest_feature_assignment_year": 2019,
+      "eligible_topics": 304,
+      "historical_edges": 1172,
+      "all_first_events": 535,
+      "eligible_first_events": 201,
+      "coverage": 0.37570093457943926
+    },
+    {
+      "experiment": "rolling",
+      "scenario": "journal_panel",
+      "cutoff": 2020,
+      "horizon": 3,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "latest_training_label_year": 2020,
+      "latest_feature_publication_year": 2020,
+      "latest_feature_assignment_year": 2020,
+      "eligible_topics": 328,
+      "historical_edges": 1302,
+      "all_first_events": 511,
+      "eligible_first_events": 191,
+      "coverage": 0.37377690802348335
+    },
+    {
+      "experiment": "sensitivity",
+      "scenario": "score_0.05",
+      "cutoff": 2022,
+      "horizon": 3,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "latest_training_label_year": 2022,
+      "latest_feature_publication_year": 2022,
+      "latest_feature_assignment_year": 2022,
+      "eligible_topics": 422,
+      "historical_edges": 2244,
+      "all_first_events": 745,
+      "eligible_first_events": 300,
+      "coverage": 0.40268456375838924
+    },
+    {
+      "experiment": "sensitivity",
+      "scenario": "score_0.2",
+      "cutoff": 2022,
+      "horizon": 3,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "latest_training_label_year": 2022,
+      "latest_feature_publication_year": 2022,
+      "latest_feature_assignment_year": 2022,
+      "eligible_topics": 327,
+      "historical_edges": 801,
+      "all_first_events": 263,
+      "eligible_first_events": 105,
+      "coverage": 0.39923954372623577
+    },
+    {
+      "experiment": "sensitivity",
+      "scenario": "exclude_S86033158",
+      "cutoff": 2022,
+      "horizon": 3,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "latest_training_label_year": 2022,
+      "latest_feature_publication_year": 2022,
+      "latest_feature_assignment_year": 2022,
+      "eligible_topics": 136,
+      "historical_edges": 409,
+      "all_first_events": 201,
+      "eligible_first_events": 50,
+      "coverage": 0.24875621890547264
+    },
+    {
+      "experiment": "transfer",
+      "scenario": "life_science_to_network_panel",
+      "cutoff": 2022,
+      "horizon": 3,
+      "training_origins": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "latest_training_label_year": 2022,
+      "latest_feature_publication_year": 2022,
+      "latest_feature_assignment_year": 2022,
+      "eligible_topics": 42,
+      "historical_edges": 63,
+      "all_first_events": 177,
+      "eligible_first_events": 19,
+      "coverage": 0.10734463276836158
+    }
+  ],
+  "runtime": {
+    "python": "3.15.0",
+    "duckdb": "2.0.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu"
+  }
+}
